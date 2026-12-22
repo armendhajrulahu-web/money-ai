@@ -2,21 +2,23 @@
 # -*- coding: utf-8 -*-
 
 """
-MONEY AI V3
-Agent de veille commerciale automatisée
+MONEY AI V3 - VERSION CORRIGEE
 
-Objectifs :
-- Budget de fonctionnement : 0 CHF
-- Rechercher quotidiennement des opportunités
-- Explorer plusieurs secteurs, sauf le transport
-- Identifier des missions et des besoins commerciaux
-- Classer les résultats
-- Préparer des idées de prestations
-- Générer un rapport Markdown sur GitHub
+Agent automatique de recherche d'opportunites.
 
-Ce programme ne réalise aucune transaction.
-Il ne contacte aucun client automatiquement.
-Il ne garantit aucun revenu.
+Fonctions :
+- Recherche multisectorielle
+- Exclusion du transport
+- Recherche de missions et de besoins commerciaux
+- Classement des resultats
+- Filtrage des articles anciens
+- Generation de rapport.md
+- Compatible avec GitHub Actions
+- Aucune API payante
+- Aucune transaction automatique
+
+Les resultats doivent etre verifies.
+Aucun revenu n'est garanti.
 """
 
 import datetime
@@ -31,152 +33,148 @@ from pathlib import Path
 from email.utils import parsedate_to_datetime
 
 
-# ============================================================
-# 1. CONFIGURATION
-# ============================================================
+# =====================================================
+# CONFIGURATION
+# =====================================================
 
 VERSION = "MONEY AI V3"
 
 BUDGET_MAX_CHF = 0
 
-MAX_RESULTS_PER_SEARCH = 15
+REPORT_FILE = "rapport.md"
+
+MAX_RESULTS_PER_SEARCH = 12
+
 MAX_RESULTS_REPORT = 20
+
 MAX_RESULTS_PER_CATEGORY = 4
+
+MAX_AGE_DAYS = 45
 
 TIMEOUT = 20
 
-REPORT_FILE = "rapport.md"
-
-USER_AGENT = "Mozilla/5.0 (compatible; MoneyAI/3.0)"
-
-# Une actualité ancienne est moins intéressante.
-MAX_NEWS_AGE_DAYS = 45
-
-# Les missions peuvent rester pertinentes plus longtemps.
-MAX_MISSION_AGE_DAYS = 30
+USER_AGENT = "Mozilla/5.0 MoneyAI/3.0"
 
 
-# ============================================================
-# 2. DOMAINES AUTORISÉS
-# ============================================================
+# =====================================================
+# DOMAINES EXCLUS
+# =====================================================
 
-# Aucun secteur n'est volontairement exclu ici,
-# sauf celui du transport.
+# Seul le secteur du transport est exclu.
 
 EXCLUDED_KEYWORDS = [
     "transport",
     "transports",
+    "transporteur",
     "logistique",
     "chauffeur",
     "camion",
     "poids lourd",
-    "livraison de marchandises",
-    "transporteur",
     "disponent",
-    "expédition de marchandises",
+    "livraison de marchandises",
 ]
 
 
-# ============================================================
-# 3. RECHERCHES COMMERCIALES
-# ============================================================
+# =====================================================
+# DOMAINES DE RECHERCHE
+# =====================================================
 
 SEARCH_CATEGORIES = {
 
     "Intelligence artificielle": [
-        "entreprises Suisse besoins intelligence artificielle",
-        "PME Suisse automatisation intelligence artificielle",
-        "missions freelance intelligence artificielle Suisse",
+        "mission intelligence artificielle Suisse",
+        "PME besoins intelligence artificielle Suisse",
+        "freelance automatisation IA Suisse",
     ],
 
-    "Création de sites internet": [
-        "recherche freelance création site internet Suisse",
-        "petite entreprise besoin site web Suisse",
-        "mission création site web indépendant Suisse",
+    "Creation de sites internet": [
+        "mission creation site internet Suisse",
+        "entreprise recherche developpeur web Suisse",
+        "freelance site internet Suisse",
     ],
 
-    "Marketing numérique": [
-        "mission freelance marketing digital Suisse",
-        "entreprise recherche gestion réseaux sociaux Suisse",
-        "besoin création contenu entreprise Suisse",
+    "Marketing digital": [
+        "mission marketing digital Suisse",
+        "freelance reseaux sociaux Suisse",
+        "entreprise recherche creation contenu Suisse",
     ],
 
     "E-commerce": [
-        "opportunités commerce électronique Suisse",
-        "petites entreprises vente en ligne Suisse",
-        "mission gestion boutique en ligne Suisse",
+        "opportunites ecommerce Suisse",
+        "mission boutique en ligne Suisse",
+        "entreprise recherche gestion ecommerce Suisse",
     ],
 
-    "Produits numériques": [
-        "vente produits numériques tendances",
-        "besoins modèles Excel professionnels",
-        "marché outils numériques indépendants",
+    "Produits numeriques": [
+        "vente produits numeriques Suisse",
+        "besoins modeles Excel professionnels",
+        "opportunites outils numeriques Suisse",
     ],
 
     "Services administratifs": [
-        "mission assistance administrative freelance Suisse",
-        "entreprise recherche aide administrative à distance",
-        "automatisation tâches administratives PME Suisse",
+        "mission assistant administratif freelance Suisse",
+        "entreprise aide administrative distance Suisse",
+        "automatisation administrative PME Suisse",
     ],
 
     "Immobilier": [
-        "opportunités services immobiliers Suisse",
-        "agence immobilière recherche prestataire digital",
+        "mission freelance immobilier Suisse",
+        "services numeriques immobilier Suisse",
     ],
 
     "Finance": [
-        "besoins outils gestion financière PME Suisse",
-        "mission freelance analyse financière Suisse",
-        "opportunités services financiers numériques Suisse",
+        "mission freelance finance Suisse",
+        "outils gestion budget PME Suisse",
+        "services financiers numeriques Suisse",
     ],
 
     "Cryptomonnaies": [
-        "entreprises blockchain Suisse services",
         "mission freelance blockchain Suisse",
+        "entreprise blockchain Suisse recherche prestataire",
     ],
 
-    "Formation en ligne": [
-        "besoins formation en ligne Suisse",
-        "mission création supports pédagogiques Suisse",
+    "Formation": [
+        "mission creation formation en ligne Suisse",
+        "supports pedagogiques freelance Suisse",
     ],
 
     "Graphisme": [
-        "recherche graphiste freelance Suisse",
-        "mission création visuels entreprise Suisse",
+        "mission graphiste freelance Suisse",
+        "entreprise recherche creation visuels Suisse",
     ],
 
     "Automatisation": [
-        "PME recherche automatisation processus Suisse",
         "mission automatisation Excel Suisse",
-        "entreprise recherche automatisation administrative",
+        "PME automatisation processus Suisse",
+        "entreprise recherche automatisation Suisse",
     ],
 
-    "Développement informatique": [
-        "mission développement application freelance Suisse",
-        "entreprise recherche développeur freelance Suisse",
+    "Developpement informatique": [
+        "mission developpeur freelance Suisse",
+        "creation application freelance Suisse",
     ],
 
-    "Autres opportunités": [
-        "mission freelance télétravail Suisse",
-        "entreprise recherche prestataire indépendant Suisse",
-        "besoins services numériques PME Suisse",
+    "Autres opportunites": [
+        "mission freelance teletravail Suisse",
+        "entreprise recherche prestataire Suisse",
+        "mission independant Suisse",
     ],
+
 }
 
 
-# ============================================================
-# 4. INDICATEURS DE PERTINENCE
-# ============================================================
+# =====================================================
+# MOTS-CLES DE PERTINENCE
+# =====================================================
 
 STRONG_SIGNALS = [
-    "recherche",
-    "recrute",
     "mission",
     "mandat",
-    "appel d'offres",
+    "recherche",
+    "recrute",
     "prestataire",
     "freelance",
-    "indépendant",
+    "appel d'offres",
     "besoin",
     "demande",
 ]
@@ -188,39 +186,34 @@ COMMERCIAL_SIGNALS = [
     "service",
     "projet",
     "contrat",
-    "rémunération",
-    "rémunéré",
     "budget",
     "tarif",
+    "remunere",
 ]
 
 LOCAL_SIGNALS = [
     "suisse",
     "vaud",
     "lausanne",
-    "genève",
+    "geneve",
     "fribourg",
-    "neuchâtel",
+    "neuchatel",
     "valais",
     "romandie",
 ]
 
 WEAK_SIGNALS = [
-    "prévisions 2030",
-    "prévisions 2035",
+    "previsions 2035",
     "classement mondial",
-    "les 10 meilleurs",
-    "les 20 meilleurs",
-    "idées pour devenir riche",
-    "gagner rapidement",
+    "devenir riche rapidement",
     "revenu garanti",
     "sans aucun effort",
 ]
 
 
-# ============================================================
-# 5. OUTILS DE NETTOYAGE
-# ============================================================
+# =====================================================
+# NETTOYAGE DU TEXTE
+# =====================================================
 
 def clean_text(value):
 
@@ -229,25 +222,41 @@ def clean_text(value):
 
     value = html.unescape(value)
 
-    value = re.sub(r"<[^>]+>", " ", value)
+    value = re.sub(
+        r"<[^>]+>",
+        " ",
+        value
+    )
 
-    value = re.sub(r"\s+", " ", value)
+    value = re.sub(
+        r"\s+",
+        " ",
+        value
+    )
 
     return value.strip()
 
 
 def normalize_text(value):
 
-    value = clean_text(value).casefold()
-
-    return value
+    return clean_text(value).casefold()
 
 
 def markdown_escape(value):
 
     value = clean_text(value)
 
-    for character in ["\\", "`", "*", "_", "[", "]", "|"]:
+    special_characters = [
+        "\\",
+        "`",
+        "*",
+        "_",
+        "[",
+        "]",
+        "|",
+    ]
+
+    for character in special_characters:
 
         value = value.replace(
             character,
@@ -257,21 +266,27 @@ def markdown_escape(value):
     return value
 
 
+# =====================================================
+# EXCLUSION DU TRANSPORT
+# =====================================================
+
 def is_transport_related(text):
 
     text = normalize_text(text)
 
-    return any(
-        keyword in text
-        for keyword in EXCLUDED_KEYWORDS
-    )
+    for keyword in EXCLUDED_KEYWORDS:
+
+        if keyword in text:
+            return True
+
+    return False
 
 
-# ============================================================
-# 6. DATES
-# ============================================================
+# =====================================================
+# GESTION DES DATES
+# =====================================================
 
-def parse_publication_date(value):
+def parse_date(value):
 
     if not value:
         return None
@@ -290,7 +305,7 @@ def parse_publication_date(value):
             datetime.timezone.utc
         )
 
-    except (TypeError, ValueError, IndexError):
+    except (ValueError, TypeError, IndexError):
 
         return None
 
@@ -312,9 +327,9 @@ def get_age_days(date):
     )
 
 
-# ============================================================
-# 7. RECHERCHE INTERNET
-# ============================================================
+# =====================================================
+# RECHERCHE GOOGLE NEWS RSS
+# =====================================================
 
 def search_google_news(query):
 
@@ -366,7 +381,7 @@ def search_google_news(query):
 
         publication = item.findtext("pubDate")
 
-        date = parse_publication_date(publication)
+        date = parse_date(publication)
 
         if not title:
             continue
@@ -375,23 +390,18 @@ def search_google_news(query):
             continue
 
         results.append({
-
             "title": title,
-
             "link": link,
-
             "description": description,
-
             "date": date,
-
         })
 
     return results
 
 
-# ============================================================
-# 8. ANALYSE DES OPPORTUNITÉS
-# ============================================================
+# =====================================================
+# CALCUL DU SCORE
+# =====================================================
 
 def calculate_score(result):
 
@@ -403,14 +413,12 @@ def calculate_score(result):
         result["description"]
     )
 
-    text = title + " " + description
-
     if is_transport_related(title):
         return None
 
-    score = 0
+    text = title + " " + description
 
-    # Les titres comptent davantage que les descriptions.
+    score = 0
 
     for word in STRONG_SIGNALS:
 
@@ -468,9 +476,9 @@ def calculate_score(result):
     return score
 
 
-# ============================================================
-# 9. DÉTECTION DES MISSIONS
-# ============================================================
+# =====================================================
+# IDENTIFICATION DU TYPE D'OPPORTUNITE
+# =====================================================
 
 def detect_opportunity_type(result):
 
@@ -479,122 +487,96 @@ def detect_opportunity_type(result):
     )
 
     mission_words = [
-        "recherche freelance",
-        "mission freelance",
-        "appel d'offres",
-        "recherche prestataire",
+        "mission",
         "mandat",
-        "recherche indépendant",
+        "appel d'offres",
+        "recherche freelance",
+        "recherche prestataire",
     ]
 
-    if any(
-        word in title
-        for word in mission_words
-    ):
+    for word in mission_words:
 
-        return "Mission potentielle à vérifier"
+        if word in title:
 
-    if any(
-        word in title
-        for word in [
-            "besoin",
-            "demande",
-            "pénurie",
-            "difficulté",
-        ]
-    ):
+            return "Mission potentielle"
 
-        return "Besoin commercial potentiel"
+    need_words = [
+        "besoin",
+        "demande",
+        "difficulte",
+        "penurie",
+    ]
 
-    return "Information de marché"
+    for word in need_words:
+
+        if word in title:
+
+            return "Besoin commercial potentiel"
+
+    return "Information de marche"
 
 
-# ============================================================
-# 10. PROPOSITIONS COMMERCIALES
-# ============================================================
+# =====================================================
+# SUGGESTIONS COMMERCIALES
+# =====================================================
 
 def suggest_service(category):
 
     suggestions = {
 
         "Intelligence artificielle":
-            "Proposer un assistant IA simple pour une PME.",
+            "Creer un assistant IA pour une entreprise.",
 
-        "Création de sites internet":
-            "Proposer un site vitrine pour une petite entreprise.",
+        "Creation de sites internet":
+            "Proposer un site vitrine professionnel.",
 
-        "Marketing numérique":
-            "Proposer un calendrier de publications.",
+        "Marketing digital":
+            "Proposer la creation de publications.",
 
         "E-commerce":
-            "Proposer une aide à la création de fiches produits.",
+            "Proposer des fiches produits optimisees.",
 
-        "Produits numériques":
-            "Créer un modèle numérique répondant à un besoin vérifié.",
+        "Produits numeriques":
+            "Creer un produit numerique original.",
 
         "Services administratifs":
             "Proposer un tableau de suivi administratif.",
 
         "Immobilier":
-            "Proposer un outil numérique de suivi des demandes.",
+            "Proposer un outil de gestion des demandes.",
 
         "Finance":
-            "Créer un tableau de suivi budgétaire non réglementé.",
+            "Creer un outil simple de suivi budgetaire.",
 
         "Cryptomonnaies":
-            "Étudier les besoins de documentation ou d'outils blockchain.",
+            "Etudier les besoins en outils blockchain.",
 
-        "Formation en ligne":
-            "Créer un support pédagogique original.",
+        "Formation":
+            "Creer des supports pedagogiques.",
 
         "Graphisme":
             "Proposer des visuels professionnels.",
 
         "Automatisation":
-            "Proposer l'automatisation d'une tâche répétitive.",
+            "Automatiser une tache repetitive.",
 
-        "Développement informatique":
-            "Proposer une petite application sur mesure.",
+        "Developpement informatique":
+            "Proposer une application sur mesure.",
 
-        "Autres opportunités":
-            "Identifier un service réalisable à distance.",
+        "Autres opportunites":
+            "Identifier un service realisable a distance.",
 
     }
 
     return suggestions.get(
         category,
-        "Vérifier le besoin avant de proposer un service."
+        "Verifier les besoins du marche."
     )
 
 
-# ============================================================
-# 11. PLAN D'ACTION
-# ============================================================
-
-def generate_action_plan(category):
-
-    return [
-
-        "Lire la source et vérifier sa fiabilité.",
-
-        "Déterminer si un client réel recherche ce service.",
-
-        suggest_service(category),
-
-        "Estimer le temps et les coûts nécessaires.",
-
-        "Vérifier si le service peut être lancé avec 0 CHF.",
-
-        "Préparer une offre uniquement si le besoin est confirmé.",
-
-        "Demander une validation avant toute démarche commerciale.",
-
-    ]
-
-
-# ============================================================
-# 12. RECHERCHE MULTISECTORIELLE
-# ============================================================
+# =====================================================
+# RECHERCHE DES OPPORTUNITES
+# =====================================================
 
 def collect_opportunities():
 
@@ -643,28 +625,10 @@ def collect_opportunities():
                         result["date"]
                     )
 
-                    opportunity_type = (
-                        detect_opportunity_type(result)
-                    )
-
-                    # Les résultats anciens sont exclus.
-                    # Les missions ont une fenêtre plus courte.
-
-                    max_age = MAX_NEWS_AGE_DAYS
-
-                    if opportunity_type == (
-                        "Mission potentielle à vérifier"
-                    ):
-
-                        max_age = MAX_MISSION_AGE_DAYS
-
                     if age is not None:
 
-                        if age > max_age:
+                        if age > MAX_AGE_DAYS:
                             continue
-
-                    # On conserve les résultats avec
-                    # un minimum de pertinence.
 
                     if score < 5:
                         continue
@@ -675,7 +639,9 @@ def collect_opportunities():
 
                     result["score"] = score
 
-                    result["type"] = opportunity_type
+                    result["type"] = (
+                        detect_opportunity_type(result)
+                    )
 
                     result["age"] = age
 
@@ -693,7 +659,6 @@ def collect_opportunities():
                     + type(error).__name__
                 )
 
-            # Petite pause entre les requêtes.
             time.sleep(0.3)
 
     opportunities.sort(
@@ -704,9 +669,9 @@ def collect_opportunities():
     return opportunities, errors
 
 
-# ============================================================
-# 13. DIVERSIFICATION DES RÉSULTATS
-# ============================================================
+# =====================================================
+# SELECTION DES MEILLEURS RESULTATS
+# =====================================================
 
 def select_best_opportunities(opportunities):
 
@@ -718,19 +683,17 @@ def select_best_opportunities(opportunities):
 
         category = opportunity["category"]
 
-        current_count = category_counts.get(
+        count = category_counts.get(
             category,
             0
         )
 
-        if current_count >= MAX_RESULTS_PER_CATEGORY:
+        if count >= MAX_RESULTS_PER_CATEGORY:
             continue
 
         selected.append(opportunity)
 
-        category_counts[category] = (
-            current_count + 1
-        )
+        category_counts[category] = count + 1
 
         if len(selected) >= MAX_RESULTS_REPORT:
             break
@@ -738,9 +701,9 @@ def select_best_opportunities(opportunities):
     return selected
 
 
-# ============================================================
-# 14. CRÉATION DU RAPPORT
-# ============================================================
+# =====================================================
+# GENERATION DU RAPPORT
+# =====================================================
 
 def generate_report(opportunities, errors):
 
@@ -758,7 +721,7 @@ def generate_report(opportunities, errors):
 
         "",
 
-        "**Budget maximum : 0 CHF**",
+        "**Budget : 0 CHF**",
 
         "",
 
@@ -766,25 +729,26 @@ def generate_report(opportunities, errors):
 
         "",
 
-        "**Statut : recherche automatisée d'opportunités**",
+        "**Recherche automatique quotidienne**",
 
         "",
 
-        "Les résultats sont des pistes à vérifier, "
-        "pas des clients confirmés ni des revenus garantis.",
+        "Les resultats sont des pistes a verifier.",
+
+        "Aucun revenu n'est garanti.",
 
         "",
 
-        "## Résumé",
+        "## Resume",
 
         "",
 
-        "Résultats sélectionnés : "
+        "Nombre de pistes retenues : "
         + str(len(opportunities)),
 
         "",
 
-        "## Opportunités à examiner",
+        "## Opportunites commerciales",
 
         "",
 
@@ -794,13 +758,8 @@ def generate_report(opportunities, errors):
 
         lines.extend([
 
-            "Aucune opportunité suffisamment pertinente "
-            "n'a été trouvée aujourd'hui.",
-
-            "",
-
-            "Cela ne signifie pas qu'aucune opportunité "
-            "commerciale n'existe.",
+            "Aucune opportunite suffisamment pertinente "
+            "n'a ete trouvee aujourd'hui.",
 
             "",
 
@@ -831,11 +790,11 @@ def generate_report(opportunities, errors):
 
         if age is None:
 
-            age_text = "Date non disponible"
+            age_text = "Date inconnue"
 
         else:
 
-            age_text = str(age) + " jour(s)"
+            age_text = str(age) + " jours"
 
         lines.extend([
 
@@ -856,7 +815,7 @@ def generate_report(opportunities, errors):
 
             "",
 
-            "**Ancienneté :** " + age_text,
+            "**Anciennete :** " + age_text,
 
             "",
 
@@ -875,81 +834,168 @@ def generate_report(opportunities, errors):
 
             "",
 
-            "**Plan d'action gratuit :**",
+            "**Plan d'action :**",
+
+            "",
+
+            "1. Verifier la source.",
+
+            "2. Identifier un besoin reel.",
+
+            "3. Rechercher des clients potentiels.",
+
+            "4. Evaluer les couts et le temps necessaire.",
+
+            "5. Verifier la possibilite de demarrer avec 0 CHF.",
+
+            "6. Preparer une offre commerciale adaptee.",
+
+            "7. Demander validation avant toute action.",
+
+            "",
+
+            "---",
 
             "",
 
         ])
 
-        plan = generate_action_plan(
-            opportunity["category"]
-        )
+    lines.extend([
 
-        for step_number, step in enumerate(
-            plan,
-            start=1
-        ):
+        "## Recommandations",
+
+        "",
+
+        "Les resultats sont classes selon leur pertinence.",
+
+        "",
+
+        "Le score ne represente pas un benefice financier.",
+
+        "",
+
+        "Avant toute activite commerciale :",
+
+        "",
+
+        "- Verifier la demande reelle.",
+
+        "- Verifier la concurrence.",
+
+        "- Evaluer les frais.",
+
+        "- Verifier les obligations legales suisses.",
+
+        "- Ne pas effectuer de depenses sans autorisation.",
+
+        "",
+
+        "## Securite",
+
+        "",
+
+        "- Aucune transaction automatique.",
+
+        "- Aucun achat automatique.",
+
+        "- Aucun envoi commercial automatique.",
+
+        "- Aucun revenu invente.",
+
+        "- Validation humaine obligatoire.",
+
+        "",
+
+    ])
+
+    if errors:
+
+        lines.extend([
+
+            "## Sources indisponibles",
+
+            "",
+
+        ])
+
+        for error in errors:
 
             lines.append(
-                str(step_number)
-                + ". "
-                + step
+                "- " + markdown_escape(error)
             )
 
         lines.append("")
 
-        lines.append("---")
+    # CORRECTION DE L'ERREUR DE SYNTAXE
+    return "\n".join(lines) + "\n"
 
-        lines.append("")
 
-    # ========================================================
-    # 15. SYNTHÈSE
-    # ========================================================
+# =====================================================
+# ENREGISTREMENT DU RAPPORT
+# =====================================================
 
-    lines.extend([
+def save_report(report):
 
-        "## Priorités commerciales",
+    Path(REPORT_FILE).write_text(
+        report,
+        encoding="utf-8"
+    )
 
-        "",
+    print(
+        "Rapport enregistre :",
+        REPORT_FILE,
+        flush=True
+    )
 
-        "Les premières pistes du rapport sont celles "
-        "qui ont obtenu les meilleurs scores textuels.",
 
-        "",
+# =====================================================
+# PROGRAMME PRINCIPAL
+# =====================================================
 
-        "Ce classement ne constitue pas une estimation "
-        "de rentabilité.",
+def main():
 
-        "",
+    print("=" * 50)
 
-        "Avant de lancer une activité, il faut vérifier :",
+    print(VERSION)
 
-        "",
+    print("Budget : 0 CHF")
 
-        "- L'existence d'une demande réelle.",
+    print("Transport exclu")
 
-        "- La présence de clients potentiels.",
+    print("=" * 50)
 
-        "- Le prix que les clients accepteraient de payer.",
+    opportunities, errors = collect_opportunities()
 
-        "- Le temps nécessaire pour réaliser la prestation.",
+    selected = select_best_opportunities(
+        opportunities
+    )
 
-        "- Les frais éventuels.",
+    report = generate_report(
+        selected,
+        errors
+    )
 
-        "- Les obligations légales applicables en Suisse.",
+    save_report(report)
 
-        "",
+    print()
 
-        "## Sécurité",
+    print("Recherche terminee.")
 
-        "",
+    print(
+        "Opportunites retenues :",
+        len(selected)
+    )
 
-        "- Aucune dépense automatique.",
+    print(
+        "Sources en erreur :",
+        len(errors)
+    )
 
-        "- Aucun achat de cryptomonnaies ou d'actions.",
+    print(
+        "Aucune transaction effectuee."
+    )
 
-        "- Aucune transaction financière.",
 
-        "- Aucun message commercial envoyé automatiquement.",
+if __name__ == "__main__":
 
-        "- Aucun client pr
+    main()
