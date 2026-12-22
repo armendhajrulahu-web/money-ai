@@ -1,7 +1,19 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
-"""MONEY AI V5 : annonces reelles, sans cle API ni depense."""
+"""
+MONEY AI V5.1 - VERSION CORRIGEE
+
+Recherche automatique d'opportunites :
+- Budget : 0 CHF
+- Transport et logistique exclus
+- Missions independantes prioritaires
+- Contrats temporaires en deuxieme position
+- Emplois salaries secondaires
+- Suppression des doublons
+- Rapport automatique GitHub
+- Aucune transaction automatique
+"""
 
 import datetime as dt
 import html
@@ -10,15 +22,33 @@ import re
 import urllib.request
 from pathlib import Path
 
+
+# ==================================================
+# CONFIGURATION
+# ==================================================
+
 VERSION = "MONEY AI V5.1"
+
 REPORT = "rapport.md"
+
 MAX_AGE_DAYS = 45
 MAX_RESULTS = 25
+MAX_EMPLOYMENT = 5
+
 TIMEOUT = 25
+
+
+# ==================================================
+# DOMAINES EXCLUS
+# ==================================================
 
 EXCLUDED = (
     "transport",
+    "transports",
+    "transporteur",
     "logistique",
+    "logistics",
+    "logistic",
     "chauffeur",
     "camion",
     "poids lourd",
@@ -35,24 +65,51 @@ EXCLUDED = (
     "dispatch",
     "spediteur",
     "spedition",
-    "logistics",
-    "logistic",
     "lieferkette",
     "lieferverkehr",
     "güterverkehr",
-    "speditions",
 )
+
+
+# ==================================================
+# LOCALISATIONS AUTORISEES
+# ==================================================
 
 REMOTE_LOCATIONS = (
     "worldwide",
     "anywhere",
     "global",
     "europe",
-    "eu",
     "switzerland",
     "suisse",
     "remote - worldwide",
 )
+
+SWISS_LOCATIONS = (
+    "switzerland",
+    "suisse",
+    "schweiz",
+    "lausanne",
+    "geneva",
+    "genève",
+    "zurich",
+    "zürich",
+    "vaud",
+    "basel",
+    "bâle",
+    "bern",
+    "berne",
+    "fribourg",
+    "neuchâtel",
+    "valais",
+    "sion",
+    "renens",
+)
+
+
+# ==================================================
+# COMPETENCES RECHERCHEES
+# ==================================================
 
 SKILLS = (
     "freelance",
@@ -72,168 +129,303 @@ SKILLS = (
     "administration",
     "assistant",
     "education",
-    "ai",
     "automation",
+    "artificial intelligence",
     "immobilier",
 )
 
 
+# ==================================================
+# NETTOYAGE DU TEXTE
+# ==================================================
+
 def clean(value):
-    return re.sub(
+
+    text = str(value or "")
+
+    text = re.sub(
+        r"<[^>]+>",
+        " ",
+        text
+    )
+
+    text = html.unescape(text)
+
+    text = re.sub(
         r"\s+",
         " ",
-        html.unescape(
-            re.sub(r"<[^>]+>", " ", str(value or ""))
-        ),
-    ).strip()
+        text
+    )
+
+    return text.strip()
 
 
 def md(value):
-    return re.sub(
-        r"(#+.!|>])",
-        r"\\\1",
-        clean(value),
-    )
 
+    text = clean(value)
+
+    return text.replace("|", "\\|")
+
+
+# ==================================================
+# RECUPERATION DES DONNEES
+# ==================================================
 
 def get_json(url):
+
     request = urllib.request.Request(
         url,
-        headers={"User-Agent": "Mozilla/5.0 (MONEY-AI-V5)"},
+        headers={
+            "User-Agent": "Mozilla/5.0 MONEY-AI"
+        }
     )
 
     with urllib.request.urlopen(
         request,
-        timeout=TIMEOUT,
+        timeout=TIMEOUT
     ) as response:
+
         return json.load(response)
 
 
+# ==================================================
+# GESTION DES DATES
+# ==================================================
+
 def parse_date(value):
+
     try:
+
         if isinstance(value, (int, float)):
+
             return dt.datetime.fromtimestamp(
                 value,
-                tz=dt.timezone.utc,
+                tz=dt.timezone.utc
             )
 
-        parsed = dt.datetime.fromisoformat(
-            str(value).replace("Z", "+00:00")
+        text = str(value).replace(
+            "Z",
+            "+00:00"
         )
 
-        if parsed.tzinfo is None:
-            return parsed.replace(
+        date = dt.datetime.fromisoformat(text)
+
+        if date.tzinfo is None:
+
+            date = date.replace(
                 tzinfo=dt.timezone.utc
             )
 
-        return parsed.astimezone(dt.timezone.utc)
+        return date.astimezone(
+            dt.timezone.utc
+        )
 
-    except (ValueError, TypeError, OverflowError, OSError):
+    except (
+        ValueError,
+        TypeError,
+        OverflowError,
+        OSError
+    ):
+
         return None
 
 
+# ==================================================
+# VERIFICATION DES ANNONCES
+# ==================================================
+
 def eligible(item):
+
     title = item["title"].casefold()
 
-    if any(word in title for word in EXCLUDED):
+    description = item.get(
+        "description",
+        ""
+    ).casefold()
+
+    text = title + " " + description
+
+    if any(
+        word in text
+        for word in EXCLUDED
+    ):
+
         return False
 
     if not item["url"].startswith("https://"):
+
         return False
 
-    date = parse_date(item.get("date"))
+    date = parse_date(
+        item.get("date")
+    )
 
     if date is None:
+
         return False
 
-    age = (
-        dt.datetime.now(dt.timezone.utc) - date
-    ).days
+    now = dt.datetime.now(
+        dt.timezone.utc
+    )
+
+    age = (now - date).days
 
     if age < 0 or age > MAX_AGE_DAYS:
+
         return False
 
     location = item["location"].casefold()
 
     if item["source"] == "Remotive":
+
         if not any(
             word in location
             for word in REMOTE_LOCATIONS
         ):
+
             return False
 
     else:
-        if not (
-            "switzerland" in location
-            or "suisse" in location
-            or "lausanne" in location
-            or "geneva" in location
-            or "genève" in location
-            or "zurich" in location
-            or "zürich" in location
-            or "vaud" in location
-            or (
-                item["remote"]
-                and any(
-                    word in location
-                    for word in REMOTE_LOCATIONS
-                )
+
+        swiss = any(
+            word in location
+            for word in SWISS_LOCATIONS
+        )
+
+        remote = (
+            item["remote"]
+            and any(
+                word in location
+                for word in REMOTE_LOCATIONS
             )
-        ):
+        )
+
+        if not swiss and not remote:
+
             return False
 
     item["age"] = age
+
     return True
 
 
+# ==================================================
+# SOURCE 1 : REMOTIVE
+# ==================================================
+
 def remotive():
-    payload = get_json(
-        "https://remotive.com/api/remote-jobs?limit=300"
+
+    url = (
+        "https://remotive.com/api/"
+        "remote-jobs?limit=300"
     )
 
+    payload = get_json(url)
+
     for row in payload.get("jobs", []):
+
         yield {
+
             "source": "Remotive",
-            "title": clean(row.get("title")),
-            "company": clean(row.get("company_name")),
+
+            "title": clean(
+                row.get("title")
+            ),
+
+            "company": clean(
+                row.get("company_name")
+            ),
+
             "location": clean(
                 row.get("candidate_required_location")
             ),
+
             "url": row.get("url") or "",
+
             "date": row.get("publication_date"),
-            "salary": clean(row.get("salary")),
-            "type": clean(row.get("job_type")),
+
+            "salary": clean(
+                row.get("salary")
+            ),
+
+            "type": clean(
+                row.get("job_type")
+            ),
+
+            "description": clean(
+                row.get("description")
+            ),
+
             "remote": True,
+
         }
 
+
+# ==================================================
+# SOURCE 2 : ARBEITNOW
+# ==================================================
 
 def arbeitnow():
-    payload = get_json(
-        "https://www.arbeitnow.com/api/job-board-api"
+
+    url = (
+        "https://www.arbeitnow.com/"
+        "api/job-board-api"
     )
 
+    payload = get_json(url)
+
     for row in payload.get("data", []):
+
+        job_types = row.get(
+            "job_types"
+        ) or []
+
         yield {
+
             "source": "Arbeitnow",
-            "title": clean(row.get("title")),
-            "company": clean(row.get("company_name")),
-            "location": clean(row.get("location")),
-            "url": row.get("url") or "",
-            "date": row.get("created_at"),
-            "salary": "",
-            "type": ", ".join(
-                map(str, row.get("job_types") or [])
+
+            "title": clean(
+                row.get("title")
             ),
-            "remote": bool(row.get("remote")),
+
+            "company": clean(
+                row.get("company_name")
+            ),
+
+            "location": clean(
+                row.get("location")
+            ),
+
+            "url": row.get("url") or "",
+
+            "date": row.get("created_at"),
+
+            "salary": "",
+
+            "type": ", ".join(
+                map(str, job_types)
+            ),
+
+            "description": clean(
+                row.get("description")
+            ),
+
+            "remote": bool(
+                row.get("remote")
+            ),
+
         }
 
 
-def classify(item):
-    title = item["title"].casefold()
-    kind = item["type"].casefold()
+# ==================================================
+# CLASSIFICATION DES CONTRATS
+# ==================================================
 
-    # Un contrat permanent ou un emploi a temps plein
-    # n'est pas un mandat independant.
+def classify(item):
+
+    title = item["title"].casefold()
+
+    kind = item["type"].casefold()
 
     permanent = (
         "permanent",
@@ -246,8 +438,12 @@ def classify(item):
         "employee",
     )
 
-    if any(word in kind for word in permanent):
-        return "Emploi salarié / permanent"
+    if any(
+        word in kind
+        for word in permanent
+    ):
+
+        return "Emploi salarie / permanent"
 
     independent = (
         "freelance",
@@ -263,78 +459,111 @@ def classify(item):
         word in title or word in kind
         for word in independent
     ):
-        return "Mission indépendante potentielle"
 
-    if (
-        "contract" in kind
-        or "befristet" in kind
-        or "temporary" in kind
+        return "Mission independante potentielle"
+
+    temporary = (
+        "contract",
+        "befristet",
+        "temporary",
+        "fixed term",
+    )
+
+    if any(
+        word in kind
+        for word in temporary
     ):
-        return "Contrat à durée limitée (statut à vérifier)"
 
-    return "Emploi ou contrat non précisé"
+        return "Contrat temporaire - statut a verifier"
 
+    return "Emploi ou contrat non precise"
+
+
+# ==================================================
+# CALCUL DU SCORE
+# ==================================================
 
 def score(item):
+
     text = (
-        item["title"] + " " + item["type"]
+        item["title"]
+        + " "
+        + item["type"]
     ).casefold()
 
     classification = classify(item)
 
-    if classification == "Mission indépendante potentielle":
+    if classification == (
+        "Mission independante potentielle"
+    ):
+
         points = 20
 
     elif classification.startswith(
-        "Contrat à durée limitée"
+        "Contrat temporaire"
     ):
+
         points = 10
 
     else:
+
         points = 1
 
     points += sum(
-        1 for skill in SKILLS
+        1
+        for skill in SKILLS
         if skill in text
     )
 
     if item["age"] <= 7:
+
         points += 3
 
-    if item["salary"\]:
+    if item["salary"]:
+
         points += 1
 
     return points
 
 
+# ==================================================
+# SUPPRESSION DES DOUBLONS
+# ==================================================
+
 def duplicate_key(item):
-    # Comparaison de l'entreprise et du poste,
-    # independamment de l'URL.
 
     def compact(value):
+
         value = value.casefold()
 
         value = re.sub(
             r"$$[^)]*$$|$$[^]]*$$",
             " ",
-            value,
+            value
         )
 
         return re.sub(
             r"[^a-z0-9]+",
             "",
-            value,
+            value
         )
 
     return (
         compact(item["company"]),
-        compact(item["title"]),
+        compact(item["title"])
     )
 
 
-def main():
+# ==================================================
+# COLLECTE DES ANNONCES
+# ==================================================
+
+def collect_jobs():
+
     results = []
+
     errors = []
+
     seen = set()
 
     sources = (
@@ -343,23 +572,35 @@ def main():
     )
 
     for source, reader in sources:
+
+        print(
+            "Recherche sur",
+            source,
+            flush=True
+        )
+
         try:
+
             for item in reader():
 
-                if not item["title"\]:
+                if not item["title"]:
+
                     continue
 
                 if not eligible(item):
+
                     continue
 
                 key = duplicate_key(item)
 
                 if key in seen:
+
                     continue
 
                 seen.add(key)
 
                 item["classification"] = classify(item)
+
                 item["score"] = score(item)
 
                 results.append(item)
@@ -367,150 +608,327 @@ def main():
         except (
             OSError,
             ValueError,
-            json.JSONDecodeError,
             TypeError,
             KeyError,
-        ) as exc:
+        ) as error:
+
             errors.append(
-                f"{source}: {type(exc).__name__}: "
-                f"{str(exc)[:100]}"
+                source
+                + " : "
+                + type(error).__name__
             )
 
+    return results, errors
+
+
+# ==================================================
+# CLASSEMENT DES RESULTATS
+# ==================================================
+
+def select_results(results):
+
     results.sort(
-        key=lambda x: (
-            -x["score"],
-            x["age"],
-            x["title"],
+        key=lambda item: (
+            -item["score"],
+            item["age"],
+            item["title"]
         )
     )
 
-    # Priorite aux missions independantes.
-    # Les emplois salaries restent secondaires.
+    missions = []
 
-    missions = [
-        x for x in results
-        if x["classification"]
-        == "Mission indépendante potentielle"
-    ]
+    contracts = []
 
-    contracts = [
-        x for x in results
-        if x["classification"].startswith(
-            "Contrat à durée limitée"
-        )
-    ]
+    employment = []
 
-    employment = [
-        x for x in results
-        if x not in missions and x not in contracts
-    ]
+    for item in results:
 
-    results = (
-        missions + contracts + employment[:5]
-    )[:MAX_RESULTS]
+        classification = item["classification"]
+
+        if classification == (
+            "Mission independante potentielle"
+        ):
+
+            missions.append(item)
+
+        elif classification.startswith(
+            "Contrat temporaire"
+        ):
+
+            contracts.append(item)
+
+        else:
+
+            employment.append(item)
+
+    selected = (
+        missions
+        + contracts
+        + employment[:MAX_EMPLOYMENT]
+    )
+
+    return selected[:MAX_RESULTS]
+
+
+# ==================================================
+# CREATION DU RAPPORT
+# ==================================================
+
+def generate_report(results, errors):
 
     today = dt.datetime.now(
         dt.timezone.utc
     ).strftime("%d/%m/%Y")
 
     lines = [
-        f"# {VERSION} | {today}",
+
+        "# MONEY AI V5.1",
+
         "",
-        "**Budget : 0 CHF | Transport et supply chain exclus | "
-        "Aucune transaction automatique**",
+
+        "## Rapport du " + today,
+
         "",
-        "Les offres proviennent de plateformes publiques. "
-        "Leur disponibilité, leur rémunération et "
-        "l'éligibilité depuis la Suisse doivent être "
-        "confirmées sur le site d'origine.",
+
+        "**Budget : 0 CHF**",
+
         "",
-        f"## {len(results)} annonces à examiner",
+
+        "**Transport et logistique exclus**",
+
         "",
+
+        "**Aucune transaction automatique**",
+
+        "",
+
+        "Les annonces doivent etre verifiees "
+        "sur les plateformes d'origine.",
+
+        "",
+
+        "## Annonces selectionnees",
+
+        "",
+
+        "Nombre : " + str(len(results)),
+
+        "",
+
     ]
 
     if not results:
+
         lines.extend([
-            "Aucune annonce ne répond aux filtres aujourd'hui. "
-            "Consultez les erreurs éventuelles ci-dessous.",
+
+            "Aucune annonce ne correspond "
+            "aux criteres aujourd'hui.",
+
             "",
+
         ])
 
-    for i, item in enumerate(results, 1):
+    for index, item in enumerate(
+        results,
+        start=1
+    ):
+
+        title = md(item["title"])
+
+        company = md(item["company"])
+
+        location = md(item["location"])
+
+        classification = md(
+            item["classification"]
+        )
+
+        salary = md(
+            item["salary"] or "Non indiquee"
+        )
+
+        contract = md(
+            item["type"] or "Non precise"
+        )
+
+        url = item["url"]
 
         lines.extend([
-            f'### {i}. {md(item["title"])}',
+
+            "### " + str(index) + ". " + title,
+
             "",
-            f'- **Entreprise :** '
-            f'{md(item["company"] or "Non indiquée")}',
 
-            f'- **Source :** {item["source"]}',
+            "**Entreprise :** " + company,
 
-            f'- **Localisation annoncée :** '
-            f'{md(item["location"] or "Non indiquée")}',
-
-            f'- **Type :** '
-            f'{md(item["classification"])}',
-
-            f'- **Contrat indiqué :** '
-            f'{md(item["type"] or "Non précisé")}',
-
-            f'- **Rémunération annoncée :** '
-            f'{md(item["salary"] or "Non indiquée")}',
-
-            f'- **Ancienneté :** '
-            f'{item["age"]} jour(s)',
-
-            f'- **Indice de pertinence '
-            f'(non financier) :** {item["score"]}',
-
-            f'- **Consulter et vérifier :** '
-            f'{item["url"]}',
-
-            "- **Action proposée :** vérifier les conditions "
-            "et préparer une candidature ou une offre "
-            "personnalisée, sans envoi automatique.",
             "",
+
+            "**Source :** " + item["source"],
+
+            "",
+
+            "**Localisation :** " + location,
+
+            "",
+
+            "**Type :** " + classification,
+
+            "",
+
+            "**Contrat :** " + contract,
+
+            "",
+
+            "**Remuneration :** " + salary,
+
+            "",
+
+            "**Anciennete :** "
+            + str(item["age"])
+            + " jour(s)",
+
+            "",
+
+            "**Indice de pertinence :** "
+            + str(item["score"]),
+
+            "",
+
+            "**Annonce :** " + url,
+
+            "",
+
+            "**Actions recommandees :**",
+
+            "",
+
+            "1. Verifier que l'annonce est disponible.",
+
+            "2. Verifier les conditions depuis la Suisse.",
+
+            "3. Verifier le type de contrat.",
+
+            "4. Confirmer la remuneration.",
+
+            "5. Preparer une proposition personnalisee.",
+
+            "6. Demander validation avant tout envoi.",
+
+            "",
+
+            "---",
+
+            "",
+
         ])
 
     lines.extend([
-        "## Limites et sécurité",
+
+        "## Securite",
+
         "",
-        "- Une annonce publiée n'est pas une vente "
-        "ni un revenu garanti.",
-        "- Les postes salariés sont distingués des "
-        "contrats potentiels.",
-        "- Aucune mission indépendante n'est certifiée.",
-        "- Les restrictions de pays, visas et autorisations "
-        "doivent être vérifiées dans l'annonce complète.",
-        "- Ne pas payer pour postuler.",
-        "- Ne pas transmettre de données sensibles "
-        "sans vérification.",
-        "- Respecter les obligations suisses "
-        "applicables aux revenus.",
+
+        "- Aucun achat automatique.",
+
+        "- Aucune transaction financiere.",
+
+        "- Aucun message commercial automatique.",
+
+        "- Aucun revenu garanti.",
+
+        "- Aucune mission independante certifiee.",
+
+        "- Verification humaine obligatoire.",
+
         "",
+
     ])
 
     if errors:
+
         lines.extend([
+
             "## Erreurs de sources",
+
             "",
+
         ])
 
         for error in errors:
-            lines.append("- " + md(error))
+
+            lines.append(
+                "- " + md(error)
+            )
 
         lines.append("")
 
+    return "\n".join(lines) + "\n"
+
+
+# ==================================================
+# ENREGISTREMENT DU RAPPORT
+# ==================================================
+
+def save_report(report):
+
     Path(REPORT).write_text(
-        "\n".join(lines) + "\n",
-        encoding="utf-8",
+        report,
+        encoding="utf-8"
     )
 
     print(
-        f"{VERSION}: {len(results)} annonces retenues; "
-        f"{len(errors)} erreur(s)."
+        "Rapport enregistre :",
+        REPORT,
+        flush=True
+    )
+
+
+# ==================================================
+# PROGRAMME PRINCIPAL
+# ==================================================
+
+def main():
+
+    print("=" * 50)
+
+    print(VERSION)
+
+    print("Budget : 0 CHF")
+
+    print("Transport exclu")
+
+    print("=" * 50)
+
+    results, errors = collect_jobs()
+
+    selected = select_results(results)
+
+    report = generate_report(
+        selected,
+        errors
+    )
+
+    save_report(report)
+
+    print()
+
+    print("Recherche terminee.")
+
+    print(
+        "Annonces retenues :",
+        len(selected)
+    )
+
+    print(
+        "Sources en erreur :",
+        len(errors)
+    )
+
+    print(
+        "Aucune transaction effectuee."
     )
 
 
 if __name__ == "__main__":
+
     main()
