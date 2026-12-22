@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: money-ai-report
+  cancel-in-progress: false
+
 jobs:
   veille:
     runs-on: ubuntu-latest
@@ -15,6 +19,9 @@ jobs:
     steps:
       - name: Recuperer les fichiers
         uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
 
       - name: Installer Python
         uses: actions/setup-python@v5
@@ -25,11 +32,39 @@ jobs:
         run: python agent.py
 
       - name: Sauvegarder le rapport
+        shell: bash
         run: |
+          set -e
+
+          cp rapport.md /tmp/money-ai-rapport.md
+
           git config user.name "money-ai-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add rapport.md
-          if ! git diff --cached --quiet; then
+
+          for tentative in 1 2 3; do
+            echo "Tentative $tentative"
+
+            git fetch origin main
+            git reset --hard origin/main
+
+            cp /tmp/money-ai-rapport.md rapport.md
+            git add rapport.md
+
+            if git diff --cached --quiet; then
+              echo "Rapport deja a jour."
+              exit 0
+            fi
+
             git commit -m "Rapport MONEY AI quotidien"
-            git push
-          fi
+
+            if git push origin HEAD:main; then
+              echo "Rapport enregistre avec succes."
+              exit 0
+            fi
+
+            echo "Nouvelle tentative dans 3 secondes."
+            sleep 3
+          done
+
+          echo "Impossible de sauvegarder le rapport."
+          exit 1
