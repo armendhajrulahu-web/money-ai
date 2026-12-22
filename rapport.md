@@ -1,73 +1,601 @@
-# MONEY AI V2 | Rapport du 22/12/2026
+# MONEY AI V3
 
-**Budget : 0 CHF | Seul le secteur du transport est exclu | Veille automatique uniquement**
+## Rapport du 22/12/2026
 
-## Les 5 pistes à examiner
+**Budget : 0 CHF**
 
-> Ce classement est un indice de pertinence textuelle, PAS une preuve de demande, de rentabilité ou de revenu.
+**Secteur exclu : transport uniquement**
 
-### 1. Les PME suisses ont besoin de meilleures solutions bancaires numériques - pme\.ch
+**Recherche automatique quotidienne**
 
-- **Catégorie :** Automatisation pour PME
-- **Indice de pertinence :** 8 (score heuristique, non financier)
-- **Article à vérifier :** [Consulter la source](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGhuQnlyaVI1UWhGSWJqdHNrODdBd29yeUxneVJyTFRheWxyaW1ZQW1ZZHF5MWZFOV85ZHBIWU1HQnNKZmpBckdaRU8tajlzUDBQbDd1SHRSaS1NY3VwejlWVWt0U3BtMHZ3OTlCQUhjcUoyR1U4NVFCRW1rY2tTbEg1SVNqTlRmQmVmYU1wbTJjRnJkaHpHX1c3elY2eWwwQ1VhdE9fYnI?oc=5)
-- **Date annoncée par le flux :** Thu, 10 Apr 2025 07:00:00 GMT
-- **Test gratuit :** contacter personnellement quelques clients potentiels avec leur accord pour vérifier leur besoin.
-- **Validation requise :** vérifier la source, les droits, la concurrence et le prix accepté avant de vendre.
+Les resultats sont des pistes a verifier.
+Aucun revenu n'est garanti.
 
-### 2. Voici les entreprises les plus innovantes de Suisse - PME Magazine
+## Resume
 
-- **Catégorie :** Assistants IA pour entreprises
-- **Indice de pertinence :** 6 (score heuristique, non financier)
-- **Article à vérifier :** [Consulter la source](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ05uR3M4NTRQM2VINm1oOFBfZ3ppWmhiVEtXWWNCLXRkS0g5LUgtNndKb3VvUzI3VEpnRmpVVk5zLXFGZ3V3Z2U0cW5uWFFsU3I3OTJnaDNHMzI4ZFJWVmU2dFJUcTlvRGxjQXNsWWY3RExCaDJMbnBpTThnT1dEcXd2Z3hjSk9Td04yU1pTVk9LZw?oc=5)
-- **Date annoncée par le flux :** Fri, 26 Sep 2025 07:00:00 GMT
-- **Test gratuit :** contacter personnellement quelques clients potentiels avec leur accord pour vérifier leur besoin.
-- **Validation requise :** vérifier la source, les droits, la concurrence et le prix accepté avant de vendre.
+Nombre de pistes retenues : 20
 
-### 3. Et si les PME n’avaient pas vraiment besoin de l’IA la plus puissante du marché ? - Trends-Tendances
+## Opportunites commerciales
 
-- **Catégorie :** Assistants IA pour entreprises
-- **Indice de pertinence :** 4 (score heuristique, non financier)
-- **Article à vérifier :** [Consulter la source](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmctUjNaX0U5YWRlZUl0eklmbDhSWUcyX0NfaEZqMl9ZelhydzFKdkJHMWxScDJEQ2lhNklBelppQy1nVTl2UUtjMThvOWdyeUFqMWtFRndjdVZyVUNZaXV3RmZvNmRKYXpxLU1RcDlBdFIwOUFNemZsSlZoMXJxMnYycEpWbnVkZFFIa09hVWR6b2J0aWtVemszUHJJb1ViZWJKS2h4bTIxRnhXWlBqN3lidTZFd1pnTXE0?oc=5)
-- **Date annoncée par le flux :** Thu, 17 Dec 2026 16:55:12 GMT
-- **Test gratuit :** contacter personnellement quelques clients potentiels avec leur accord pour vérifier leur besoin.
-- **Validation requise :** vérifier la source, les droits, la concurrence et le prix accepté avant de vendre.
+### 1. Recherche en Suisse : entreprises investissent 19 milliards malgré recul de la pharma - 20 Minuten
 
-### 4. IA: Les cyberattaques contre les PME suisses explosent - Blick
+**Domaine :** Creation de sites internet
 
-- **Catégorie :** Assistants IA pour entreprises
-- **Indice de pertinence :** 4 (score heuristique, non financier)
-- **Article à vérifier :** [Consulter la source](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTlotQ3ZfOWhfcDl6ZmpOVHozWGZTOXA4V0F4aHJVUkFCSHctWllfQ0F3cTdOMDdJMDI5cm5BdUQ0ckowSEtXUmdvYWI1UHhjdGdoUno3Y1VhcEZYdS1uSDZsV2lhSkhuSDZNVnlMYjBObjY2MHFkUzNkMlMyQ2tSc0JPalAySVJ0cV9nNENpR3U2RFR1STNN?oc=5)
-- **Date annoncée par le flux :** Wed, 16 Sep 2026 07:00:00 GMT
-- **Test gratuit :** contacter personnellement quelques clients potentiels avec leur accord pour vérifier leur besoin.
-- **Validation requise :** vérifier la source, les droits, la concurrence et le prix accepté avant de vendre.
+**Type :** Information de marche
 
-### 5. Les PME suisses prennent goût à l’intelligence artificielle - ICTjournal
+**Indice de pertinence :** 19
 
-- **Catégorie :** Assistants IA pour entreprises
-- **Indice de pertinence :** 4 (score heuristique, non financier)
-- **Article à vérifier :** [Consulter la source](https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3FnVzhOSzdIQ2NyUkxwUy1qV3pyZUZTOHN1d25hbTdiWGhwazZPN0E0UHZyWUg4dGtwejdjNUJyRnF4eXJLUTZPNUhSMmItd0hGbzd5X3h5LXV2cVdLYnRtdWs4WGNTeng5WXhDWF9nc3VDYXZPUllTZ2sxLWRQRG9jaWNqeW9Ydm5ZZkV0SWZhanczVmRVakNLOXpkc09vdWc?oc=5)
-- **Date annoncée par le flux :** Thu, 09 Oct 2025 07:00:00 GMT
-- **Test gratuit :** contacter personnellement quelques clients potentiels avec leur accord pour vérifier leur besoin.
-- **Validation requise :** vérifier la source, les droits, la concurrence et le prix accepté avant de vendre.
+**Anciennete :** 0 jours
 
-## Autres articles filtrés comme potentiellement pertinents
+**Source :** https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV3lnNlNGZDd2OTJNUzhzdENsVGtvQVhuTUZ6V0xlY0tmc1MyNWFFR2RiNXZDdnNMOHRyNk96V0djZHhvS2xWNEhFd1UxMmJFaEVXbEVWRExCRkZJV3VRZWlEQnRxZElQTktwcFFrTHZVRXAxdHlCTEhjQW1FYjF0bUgyemowUkZfeHpZbkdld181TnNCaU5PUmZpT3MzZ2JlVTB5Q2ZrTVQ?oc=5
 
-- [Les PME suisses sous-estiment les cyberrisques : la protection de base et la couverture d’assurance restent lacunaires - Deloitte](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWTlUeEphNVVmRFJ1UUV3d0ROcl80VkxxdGk0eVRvcndQV05IQm1CYWZvaW1tVUc2QVFGWEJremtrXzQxZUcybjVyYzk0QnNVWlZ2Mm1HVGFBcmZZa0Y0Y1B6VHZEQWx2cFdQR2I4Mi1hWTVlM0JVVnJ0QWJxQm9GejNLTHU4T2dON2QwTHRHamRlVlZlRmxVdEYtbEdBejJzb2Q2RFZ6b0VRdDRrcXV3dHNYWGtYdkxiMUFBM2dRQ3g0T2tlcWNYc3VxZ1lpeTJ6ODFpUk1KY2ZHb1lUVU1MRnZDeXY3S00?oc=5) | Assistants IA pour entreprises | indice 4
-- [Les entreprises suisses dangereusement exposées aux cyberattaques à l'IA - 24 Heures](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWFHYXRTalAteW5Tb3JkLUNBZVlQNWpKd3VCakJXeTVsN2w1MTc3V1U2WlVjdlRTU3g1blVxMmxraW9zRGRWNWRBbWQ0c0hORXNSLU1MWk9Db0ZUanh2RVdXY1FaeExiSlJGLXRWSkpYUEQ4emhPaVJXMERGLVJNbFdGT25vYXp0d21DemlSdHVRdFlW?oc=5) | Assistants IA pour entreprises | indice 4
-- [Les entreprises suisses mal préparées aux cyberattaques basées sur l’IA - agefi\.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxNYndMcGRrUjNEYWQ5SkxueWdBM0xoUHp3UWFfdnRMMTc0VnRpZktIeGozcEF5RWFHMkw4VDczSmhtelJQZEhRYlVwRjJhOGZOWU9yLUpDR1FGeGhmWThWWVdHWmRjaW5PSlZkTlI0ZUxaQW9PYWlfRjlVSTBFUHFvMXNfVFlIX0dmUzZaRzVhSlNNMVM0OE9OcEFZYVJncWpFSVd2VVI2Q3FSbjdGb2VaZQ?oc=5) | Assistants IA pour entreprises | indice 4
-- [Sous-estimés, non protégés, sous-assurés : les cyberrisques pour les PME en Suisse - Deloitte](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQWt1Y0N6eUwwaHlVb2J0WmtfUWJ5OXl6UlBYRGhiWC1ES2I0SFhlNHpNZ1FBRENKaGhRSU15WnFZTFNnSzRjamkzSlc1TzRhY1FrSnlHZ0dvOGdJNExzUGI4cDAxMVF5Q2ZYWUgzeXdQa0J4R253R1VoVmVfQTY1aTU3TV9HNFMxSE52Z3prZVNVLTJubV82RG5vYw?oc=5) | Assistants IA pour entreprises | indice 4
-- [Un peu perdues face à l’intelligence artificielle, les entreprises suisses adoptent des comportements très différents - Le Temps](https://news.google.com/rss/articles/CBMi3gFBVV95cUxORHpZcW1MUEprWlZURWRNeFlwQ3ZFUGxfRmY0NmdzR0ZQekV4M1J1OU9aaTNrWG5XOElvR2hBV0ZlMVE3SWgzdVU5NnlYbkN6dHJweGNfcUVTb192Y1RfRmpWc3dfSHVselN2Y3M0b0lRR01VNWU5WjVyeXlxNXZESEVTWGM0LWJwb3pGZXNkbkZoWXBMODhfQW9DbUZhdTNnaHpLV0Jvc0FIaXprOHotQXh1ZnQyYVQxMU5Sb04wcTRRaUI5T2VOeVhZaU55ODR0VWRKVFk3STI2WFNhUVE?oc=5) | Assistants IA pour entreprises | indice 4
-- [Cybersécurité: 74% des entreprises n'ont pas de stratégie contre les attaques par IA - blue News](https://news.google.com/rss/articles/CBMitwFBVV95cUxOMi1zVktzSUNWLThEQk1ET1lac041STVrUmp3YUNBOGJoM1BUSFpEc3FLb0xkRDNLaXUwTEdscTFXY2h6X25GOTJ0OXVuRXpMeWtodGM1UTU0NGZCZlByc0RWU2Vka2dhQWZrdlYxUF9LcThpWE9kZER4dmFESjE1U1NUSU5IMzlkbnFfeFZ3ZnRfUVh6Njl1ZWo2aXNxS0VTQUxHajdWaEkwVkFWbndKcXZ5RU5Udms?oc=5) | Assistants IA pour entreprises | indice 2
-- [IA et cyberattaques: la Suisse face à une accélération sans précédent - Le blog high-tech et telecom](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY0IxcDVZQm9iVnVKcXZkTXlsV0hYbHFNZ2l6S0NpN3F4T3JMYXJpaFhzMmhheDh2Y2FBRk9SdHhJSEFfWHFaZVF4UEt5UUV0eTJXMmtPOW9zQW9pZHlxQmR3Q2hmT0VWMklRUjZ1aDBST3M2Y3VYZjBVdURhMF9kbTRnWU1uVmJMTWpvRzY5MWszRE9LUTViNjRpT3c2dzQyQXVIUDVNTnpIZw?oc=5) | Assistants IA pour entreprises | indice 2
-- [Les cyberattaques basées sur l’IA aggravent les risques pour les PME – les conseils d’administration sont à la traîne face à cette évolution - Deloitte](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaVZ4bzFTaGFBSkJKaWFtdkFtRHlDT2N2UDNpVzFGa1FkYUliZmlIbUVqZTZYRjI5NXhLVXRNdHU0Y1NpTFdBQVdMaW4tdTRVM1pld1dRZmg4WFNOQUtoeUpLdFkxQzIxalgzZndPQk1DbmVRRXZiWkdxc1dtS0RGOS02UjVtMU9QRlJrRVMyejBwMGY0WFVoRU42Y2w1UlI2amgxRDVGaExhSWZSYmExbkd4bnI3LUJjbk12RVZQc3g1bG41S2I3eFlrOW50cDN0ZlhFUUc4YkJybnRQbHRkQ2xhcHFQdGkzT2Zna0NMTFQ?oc=5) | Assistants IA pour entreprises | indice 2
-- [Les entreprises pas toujours bien préparées face aux cyberattaques - RFJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVk8yM3pWbTNXVlFReFcxU3dOVjl5LWNuOUYzejgxTGhSTHVZZkpGTURvZzAwTW9GZ1lYT1ZjZlM0SEExTC1saVVkbm1IdllnSURXTndfZzdZM3ZRRkdWSXh3ZWhfSlc0THl4Tl9la09OR2R2Ym1KcGJCOFgzeFVXQlNNM0NjOXZreHhkNEl2S3ViR0NTN0pqQVlmTFRDd1drazlHcElBYlMwUDJqOFRhbXhUbw?oc=5) | Assistants IA pour entreprises | indice 2
-- [L’IA gagne du terrain chez les entrepreneurs suisses - ICTjournal](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRjMtOWRxT3RwTUh4aW5hRnZIVXVtV0NadFBCNDVid05kWUpVUEJXVVZsemQ0bTBEVTJWcEpoZHdLWUhBajhMbVBRSDBzS0RmUS00RFROa2Vua0tOVFEwN3JKSWJib21oNUtDbWg0LU1lWjB1d0thanFybzhYTm5SajV0WnlqVXduVE5NNWwwS25TWkhQbE9HUWZWbw?oc=5) | Assistants IA pour entreprises | indice 2
+**Service envisageable :**
 
-## Contrôle des risques
+Proposer un site vitrine professionnel.
 
-- Aucun revenu n’est garanti ou calculable à partir de ces articles.
-- Aucune dépense, prospection de masse, publication commerciale ou transaction automatique. Les secteurs financiers et autres restent inclus dans la veille, sans recommandations d’investissement.
-- Vérifier les règles suisses applicables avant toute activité indépendante.
-- Les flux RSS peuvent contenir des informations hors sujet ou indisponibles.
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+### 2. Et si les PME n’avaient pas vraiment besoin de l’IA la plus puissante du marché ? - Trends-Tendances
+
+**Domaine :** Intelligence artificielle
+
+**Type :** Besoin commercial potentiel
+
+**Indice de pertinence :** 16
+
+**Anciennete :** 5 jours
+
+**Source :** https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmctUjNaX0U5YWRlZUl0eklmbDhSWUcyX0NfaEZqMl9ZelhydzFKdkJHMWxScDJEQ2lhNklBelppQy1nVTl2UUtjMThvOWdyeUFqMWtFRndjdVZyVUNZaXV3RmZvNmRKYXpxLU1RcDlBdFIwOUFNemZsSlZoMXJxMnYycEpWbnVkZFFIa09hVWR6b2J0aWtVemszUHJJb1ViZWJKS2h4bTIxRnhXWlBqN3lidTZFd1pnTXE0?oc=5
+
+**Service envisageable :**
+
+Creer un assistant IA pour une entreprise.
+
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+### 3. Cette entreprise va verser des salaires dignes de la Silicon Valley en Suisse - Watson
+
+**Domaine :** Creation de sites internet
+
+**Type :** Information de marche
+
+**Indice de pertinence :** 14
+
+**Anciennete :** 1 jours
+
+**Source :** https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSG1TNzA1UjYzQWVfWVFQOC04NnctcC1XaW96aGM1Z3JzSTZHSmk0OEFFRGx2aUVZNzZwRHRXLU9OWGVQdkNZcjFlSUpvTE40YWxuVWxqOVAwS2NhcGZVVGp0MndtLXhhR1c2cnZrT2xyV1c4OVlHbGlqU1ZPMm1sM1g5UnYtTkdaRTRsNGJ2NmNrbnp4bEw3cjVhdHR3cnlGU0RwS2lsSE5qOFZiVWtVV19LMDlmZ1d4dVVN?oc=5
+
+**Service envisageable :**
+
+Proposer un site vitrine professionnel.
+
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+### 4. Marie-Laure Gallez dévoile les pièges de l’IA pour les PME suisses - PME Magazine
+
+**Domaine :** Services administratifs
+
+**Type :** Information de marche
+
+**Indice de pertinence :** 14
+
+**Anciennete :** 7 jours
+
+**Source :** https://news.google.com/rss/articles/CBMikAFBVV95cUxQeWZRTkp3dldpSW1ialFWN2FuT01CNnVNb1p2Rm1lVmQ1TUNaRHNWMjllamxfSDAybE9uNU1QcC1hMUQ3RER5SXdwcTFvOHlaMkxyTUNvbTFjcFZxQjRqRU1vNFc4VnZabVV5Uk9ZbFc1dmpINzA0QzBNdGVodURMUHQ1bDNkVkNlSnJZSzBObFA?oc=5
+
+**Service envisageable :**
+
+Proposer un tableau de suivi administratif.
+
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+### 5. Meilleures agences IA en France en 2027 : notre sélection pour les PME et les ETI - Le Quotidien des Entreprises
+
+**Domaine :** Automatisation
+
+**Type :** Information de marche
+
+**Indice de pertinence :** 14
+
+**Anciennete :** 3 jours
+
+**Source :** https://news.google.com/rss/articles/CBMixAFBVV95cUxNWnFjOUc5VnhQWGdYTFY3TWMydk5mbDIwZzYydUhNZzI2Z0NoQllPMXN0UU91ZWZfN0ItNlNWbEVMVk83cTJlN090bVZianlTLVJUOHhvRGdScTJMSGFDMENJVjdsSkdEbFJ1WlVFSG9rVVFHT2Nyc29ndTlIZWF4YjVzX05MUEJ5ZnR6M1VfYzJQRWR5QU9sTGxGdmVoRmp3alpkSjloZTVDNkdSNkZzTkJob2x5X2V4RVRqYmprb2tGOVpk?oc=5
+
+**Service envisageable :**
+
+Automatiser une tache repetitive.
+
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+### 6. Lagercrantz acquiert une entreprise norvégienne d’automatisation - Zonebourse Suisse
+
+**Domaine :** Automatisation
+
+**Type :** Information de marche
+
+**Indice de pertinence :** 14
+
+**Anciennete :** 1 jours
+
+**Source :** https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeVdmMDdqeDBlLXA0X2g4NjlVa090bVdEZ1lMUnhnOG5QamFPbXNuV1NBdHJ5bk9LQ2dacnpyS2pQU0NMaUlYVkdtR1NfLXlBd3NiU3BEanhXMkVXa2ZteWZpektwTlh1bWlxRUhKVW9tSkRuQVQ5cXVUeUFXdW9GVEE3ZGpqNndIMVlXdFJBZ2o4T3RYZnRrTmRHN3hjYzZwSWtpdHpDYWZBTnppYmkxWDUtSERjV1BKRXIyQ0lJbVpELUU?oc=5
+
+**Service envisageable :**
+
+Automatiser une tache repetitive.
+
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+### 7. Les cyberattaques explosent en Suisse: voici les entreprises touchées - Watson
+
+**Domaine :** Autres opportunites
+
+**Type :** Information de marche
+
+**Indice de pertinence :** 14
+
+**Anciennete :** 4 jours
+
+**Source :** https://news.google.com/rss/articles/CBMitAFBVV95cUxQLW9JcGRhUGtuaEF0SEJ1X3lqZ21lNE5JbDNsTHVIU3EwT0hVLXR3cXdKZTFZcHlqcm9aeHk1VXpiazZuZDJORE5ZamxqSTFhTUE3aWhfR0ptV1ZjMXdJcDRPbVVVZkhRT1dLQ0xCODNNQjVMSXRidEMxXzVKRUd4MG1oZW5NOUJ3cEtCc1RkT1FYM0daZXVUbFVkQVlzX1hZMktxQ2NnM0poUWp6TEtKdmxJNDA?oc=5
+
+**Service envisageable :**
+
+Identifier un service realisable a distance.
+
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+### 8. Quête de l’Épiphanie 2027 - Conférence des évêques Suisses
+
+**Domaine :** E-commerce
+
+**Type :** Information de marche
+
+**Indice de pertinence :** 11
+
+**Anciennete :** 1 jours
+
+**Source :** https://news.google.com/rss/articles/CBMiWkFVX3lxTE84Nlhqb0FDVU9KZjFKY0dWVENoRlNmV3FDYkNySEhTZElORmdNc3RrTzNLY1ZncW81ZjEydmV0UVdzYjRibVVSa0lZZl9ZRmN3S283RVhmSnllQQ?oc=5
+
+**Service envisageable :**
+
+Proposer des fiches produits optimisees.
+
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+### 9. «Déconnectez tout ce qui est possible d’internet»: menace majeure en cybersécurité, l’IA crée un vent de panique qui touche la Suisse - Le Temps
+
+**Domaine :** Immobilier
+
+**Type :** Information de marche
+
+**Indice de pertinence :** 11
+
+**Anciennete :** 5 jours
+
+**Source :** https://news.google.com/rss/articles/CBMiggJBVV95cUxOQmppNlJZTFg2T3hUS3o4RDZCVEl0V3dBa29HZTRPcXlRbWFTVE11eV82WFI1aGhPeUY0bmwxN0NGcDdocHJTakg3cDhNeExXZll2LTd5TzJQUjJiQ0taRkNieU41RURQSU9pMHdJUnlEejVNWEk5VVlTbEVEcmJ1YmVleWhGUkRvbkNuam4xbEJRdVpWa3NmOWYyQUVPajlSbmxhNXpObGUzU2o4WkdzcGNGMG12QVRXQUY3NEFZakhQYmh0aUhFOW5BamF4NGxmYmF4WmwxeXQ0U1Vmci0xMUtPQWFSeHgtNFhiZkdpbnFOSEtEcFFJZ0x2RDloVnRKRnc?oc=5
+
+**Service envisageable :**
+
+Proposer un outil de gestion des demandes.
+
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+### 10. Les cyberattaques se multiplient en Suisse - agefi.com
+
+**Domaine :** Autres opportunites
+
+**Type :** Information de marche
+
+**Indice de pertinence :** 11
+
+**Anciennete :** 0 jours
+
+**Source :** https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVGt1b3YzZHR1R2RUWi1fVXVjZE5ESXRZdXVrMW80VjVyWnBUUV83SEtTelo1bUZsZGkxc0tsOUZqSjVIS1g3MWliUHZYRVEtUEt1X2JpYmVxcHJKdkNrUVh5QnZzRl9OU2s5bEtsSkVIM2JWcEswVGpHQ0tmMmFUUU5aQTNHeVVDbUdr?oc=5
+
+**Service envisageable :**
+
+Identifier un service realisable a distance.
+
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+### 11. Succession d’entreprise à la quarantaine: José Lopez - UBS
+
+**Domaine :** Autres opportunites
+
+**Type :** Information de marche
+
+**Indice de pertinence :** 11
+
+**Anciennete :** 6 jours
+
+**Source :** https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYUlPaVpCMzgtM3Y3RTFGcE5EZUNfRWpISUxwdFY1WVhDR1J6anF6cnUwTWF3Zmh0SUVNMXh0RnNlZ05iX2tVaEFzMjFHamNUZjFtNXV6bUk1UnRYdHVPelpsLW0yekdyQlJhaFFsOXFILWI3VzFLWnNTU2lLVm9QRlB5dGFiTUVUM0x2UkZ0QURabG41R1BiUWJzUVlkckNES0JvY0ZSLUtZVlFsaV9pZG8xbTlKRjJqVzZz?oc=5
+
+**Service envisageable :**
+
+Identifier un service realisable a distance.
+
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+### 12. Lundi RP : 6 agences remportent des budgets - CB News
+
+**Domaine :** Marketing digital
+
+**Type :** Information de marche
+
+**Indice de pertinence :** 8
+
+**Anciennete :** 16 jours
+
+**Source :** https://news.google.com/rss/articles/CBMiekFVX3lxTE9kdzQ4SEpCeEktRWZPLTVOMHZReTVRcWVPcUpOc2ItLVRmMENldFlFcXh6bV93eWlaeWxISW5nT2dvSlhVeXY2ZVhrZHJzT0hFY2hmWmZfNDdSWmNCcEdEWTNhc3pmYjhFcXh2RVZsdDhXQnl5Q2R4ZkFn?oc=5
+
+**Service envisageable :**
+
+Proposer la creation de publications.
+
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+### 13. Immobilier : Acheter-Louer.fr mise sur les portefeuilles numériques - Le Revenu
+
+**Domaine :** Produits numeriques
+
+**Type :** Information de marche
+
+**Indice de pertinence :** 8
+
+**Anciennete :** 0 jours
+
+**Source :** https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd3ViajRCeEU3NklZZ2haekxGODZmWWFBTmEteExHbzhUV0dYZU1Ta3JCVmhaY2NMM0dTcHN0Qmw3YzNoYzhxR3hSQVlCZ09PUHFGSzEzSW16N0REVDlHUHRUUFZrRWo4NkdObFBWRFBHb1NXX3ZCVU9HNnBtYXlqcVFkYW81cG0wQ1AyQ3Zab3B0S0c2NDNJeG9yWWMwY3Vib3lQVE5yMDU1cmZnV3NlSWRVeFFFc3RJRkdTT0o3eWRWUQ?oc=5
+
+**Service envisageable :**
+
+Creer un produit numerique original.
+
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+### 14. Quel PC portable choisir pour le travail et la bureautique ? Notre sélection - L'Éclaireur Fnac
+
+**Domaine :** Produits numeriques
+
+**Type :** Information de marche
+
+**Indice de pertinence :** 8
+
+**Anciennete :** 7 jours
+
+**Source :** https://news.google.com/rss/articles/CBMivgFBVV95cUxQbmMwaXludVJBX2FfaUVBTmN4WkhhczNkMi1MUzBOYnJOUy15clpWVndmdUk0Ym9uc043STRJdHZRZlJHNndHT2tRSlNaSVhMdEU0cFh2U3o3NjJmNHR6RU5nTEtSb0NYVS0zVnZBNFpvSjlyZzN6Qkx0bXJkV3hkcW1ZeWcxVlFXMWgwcmQxc2NsVDRPaHpONkZuQTF4Y25NVzcteWlyM1c3enptbzJUZUJSY3VIVmFPQnhZU0Rn?oc=5
+
+**Service envisageable :**
+
+Creer un produit numerique original.
+
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+### 15. NextGen: la banque privée suisse sous pression - allnews.ch
+
+**Domaine :** Produits numeriques
+
+**Type :** Information de marche
+
+**Indice de pertinence :** 8
+
+**Anciennete :** 21 jours
+
+**Source :** https://news.google.com/rss/articles/CBMilwFBVV95cUxNMFN0dDlwcTRPcm5HM1NwRmZBcjJUaWNQVjVIMnNUZzBrWkNuaFZSb2hPNnpvQ0N3QWU4cl9yTk9wVHBaa0xSc0tvNl9WYlpIRVZRQXF0TUo1Y0VXTzBvSXNjZWpWOE5mZ0p2Z2t5cDJtV1VaQm9RSlJFOUduaFYwX1ItbjBscDRjU0ZhZHFiTmZiRXlYcGFr?oc=5
+
+**Service envisageable :**
+
+Creer un produit numerique original.
+
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+### 16. Galaxus confirme avoir été touchée par une cyberattaque - Watson
+
+**Domaine :** Autres opportunites
+
+**Type :** Information de marche
+
+**Indice de pertinence :** 8
+
+**Anciennete :** 4 jours
+
+**Source :** https://news.google.com/rss/articles/CBMiqgFBVV95cUxQazdZRmZ2LVNrZDUzR2d2M21seUpDNmhwUnJjQTJWdFpXaU5uYmlZUFdJdXo1TGphZng1b3ZoMzYwbEQyTkVOWXBDWDNyalZlQlB4ZE1ZVWd1UmJEei1xRVd4MEpMcjB5T0QyTm9XX284QkdjSDBVcm1YQlF4aTI0bWtmVGV3cFR1VWNWVVZEbWozbk9rakVhY1c2MTg5ai0yeFlTaWs2S3Judw?oc=5
+
+**Service envisageable :**
+
+Identifier un service realisable a distance.
+
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+### 17. Après huit années de voyage, la mission BepiColombo prête à percer les secrets de Mercure - Le Temps
+
+**Domaine :** Intelligence artificielle
+
+**Type :** Mission potentielle
+
+**Indice de pertinence :** 7
+
+**Anciennete :** 34 jours
+
+**Source :** https://news.google.com/rss/articles/CBMixgFBVV95cUxOc0ZTdTVPSXI0SlZobGplRTQ3WjFYaGFMSEZsVE93bl9rWkNpeXQxa3JHQ1REQ0dlNG9jWDktYVVMcFZPX1dRc2N5U2NPVU9hdnplMTdQRW5Ua3RodUZyaHVjcWZrM0dlYTV1SWczcXotc0d4SjRFMklXODVkQmpQNEppWWJ3d0RSMVBkVndGTEo2aVZpYU40ZnkwMGgxTVQyREJ1WGxmZVZZd2ExT1AtX1BSMUc5X0pIeTh2VXFMekhoYnQzX3c?oc=5
+
+**Service envisageable :**
+
+Creer un assistant IA pour une entreprise.
+
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+### 18. En Chine, le numérique règne sur le marché des produits de beauté, entre live streaming et influenceurs aux 100 millions d’adeptes - Le Monde.fr
+
+**Domaine :** Produits numeriques
+
+**Type :** Information de marche
+
+**Indice de pertinence :** 5
+
+**Anciennete :** 18 jours
+
+**Source :** https://news.google.com/rss/articles/CBMiowJBVV95cUxPeUdybHh3Y2RCNGFSSkJzLTNjaEpMamFIVlBNUTVFcDFvTTE0T3llTEtad2hpVzY3YmdseUoydmVvVFZnMDc4YlhtU1ZmVDdMWkhrYUZ2akg5Z1JuV2VKOHdnaVluMGxNWlItUXVLa3VJNEY3X29FS2wtYUYwUnZsYlZNenRfSE9KZjFXajhJTXlqdWFidmFmLWJUQTlFdmdLc0lSSUhKR3kyNzRpM2lDNmpJNGNReVNqRUNQRlE3Mjc1N21DNGY4bEozU09CeU9fWTRLYnMxRmZBVlpCWTZRbEZrUHRVaUtCcG55eHJpTVNWbmNRdnNWSzVRUS1aY3dtZnFKMXpSa1B5dmhiZjJSVmVjelVmYmFFbk0wVVJHMVh4RlE?oc=5
+
+**Service envisageable :**
+
+Creer un produit numerique original.
+
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+### 19. Un choc fiscal positif viendra d’Espagne - allnews.ch
+
+**Domaine :** Immobilier
+
+**Type :** Information de marche
+
+**Indice de pertinence :** 5
+
+**Anciennete :** 19 jours
+
+**Source :** https://news.google.com/rss/articles/CBMijAFBVV95cUxPczBaYkFLdU56RWVfang0RFpwSkFoUS1ubGNqZHB4Zk5pcFBuTUVMVWZrNDJEbzZ3SzY2NG1nYUVnUjlNVDc1NDRtclV0Y3o5UHVqeFVkcHNSMmRQRGFpWjBKZFpORV9JQWh0d2tydjNSUV9TWHc5T3A1Y0pyZ2hvei1zSzA2Y3RGTDdBXw?oc=5
+
+**Service envisageable :**
+
+Proposer un outil de gestion des demandes.
+
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+### 20. Blue Summit Switzerland : comment l’industrie tech contribue à résoudre les problèmes liés à l’eau - Swissmem
+
+**Domaine :** Automatisation
+
+**Type :** Information de marche
+
+**Indice de pertinence :** 5
+
+**Anciennete :** 21 jours
+
+**Source :** https://news.google.com/rss/articles/CBMieEFVX3lxTE5XTVZhVVV0cnJtemdvRG1MRVlRVlY0SFVaNVBIMEJkUjkyWWUxd3B4YWt0Z21TSGlreU4yYlBDMURQMVdadzN5TG5jZUdRRGYyUnhoQ3RrWEM4aVl6NWhUUHVGZjJHaXJ6ZU5iOTN2RXg4a2xhMUZ2VQ?oc=5
+
+**Service envisageable :**
+
+Automatiser une tache repetitive.
+
+**Plan d'action :**
+
+1. Verifier la source.
+2. Identifier un besoin reel.
+3. Rechercher des clients potentiels.
+4. Evaluer les couts et le temps necessaire.
+5. Verifier la possibilite de demarrer avec 0 CHF.
+6. Preparer une offre commerciale adaptee.
+7. Demander validation avant toute action.
+
+---
+
+## Recommandations
+
+Les resultats sont classes selon leur pertinence.
+
+Le score ne represente pas un benefice financier.
+
+Avant toute activite commerciale :
+
+- Verifier la demande reelle.
+- Verifier la concurrence.
+- Evaluer les frais.
+- Verifier les obligations legales suisses.
+- Ne pas effectuer de depenses sans autorisation.
+
+## Securite
+
+- Aucune transaction automatique.
+- Aucun achat automatique.
+- Aucun envoi commercial automatique.
+- Aucun revenu invente.
+- Validation humaine obligatoire.
 
