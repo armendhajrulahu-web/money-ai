@@ -1,6 +1,6 @@
 # MONEY AI V5.1
 
-## Rapport du 22/12/2026
+## Rapport du 23/12/2026
 
 **Budget : 0 CHF**
 
@@ -12,40 +12,9 @@ Les annonces doivent etre verifiees sur les plateformes d'origine.
 
 ## Annonces selectionnees
 
-Nombre : 10
+Nombre : 14
 
-### 1. Senior PR & Content Manager (Contractor)
-
-**Entreprise :** Neuralconcept
-
-**Source :** Arbeitnow
-
-**Localisation :** Lausanne
-
-**Type :** Mission independante potentielle
-
-**Contrat :** Contract
-
-**Remuneration :** Non indiquee
-
-**Anciennete :** 0 jour(s)
-
-**Indice de pertinence :** 25
-
-**Annonce :** https://www.arbeitnow.ch/jobs/companies/neuralconcept/senior-pr-content-manager-contractor-lausanne-26371
-
-**Actions recommandees :**
-
-1. Verifier que l'annonce est disponible.
-2. Verifier les conditions depuis la Suisse.
-3. Verifier le type de contrat.
-4. Confirmer la remuneration.
-5. Preparer une proposition personnalisee.
-6. Demander validation avant tout envoi.
-
----
-
-### 2. Freelance Writer
+### 1. Freelance Writer
 
 **Entreprise :** IAPWE
 
@@ -76,7 +45,7 @@ Nombre : 10
 
 ---
 
-### 3. Freelance Copywriter
+### 2. Freelance Copywriter
 
 **Entreprise :** Coalition Technologies
 
@@ -107,25 +76,25 @@ Nombre : 10
 
 ---
 
-### 4. Senior DevOps Engineer – GenAI / RAG
+### 3. Business Analyst Processes and Data
 
-**Entreprise :** Callista Group AG
+**Entreprise :** SwissPeak Partners GmbH
 
 **Source :** Arbeitnow
 
-**Localisation :** Zürich, Zürich, Switzerland
+**Localisation :** Zurich, Zürich, Switzerland
 
 **Type :** Contrat temporaire - statut a verifier
 
-**Contrat :** Experienced, contract
+**Contrat :** Mid, contract
 
 **Remuneration :** Non indiquee
 
 **Anciennete :** 0 jour(s)
 
-**Indice de pertinence :** 14
+**Indice de pertinence :** 15
 
-**Annonce :** https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-devops-engineer-genai-rag-zurich-22387
+**Annonce :** https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/business-analyst-processes-and-data-zurich-354598
 
 **Actions recommandees :**
 
@@ -138,7 +107,162 @@ Nombre : 10
 
 ---
 
-### 5. Full-Stack Developer
+### 4. Cloud and Platform Engineer
+
+**Entreprise :** SwissPeak Partners GmbH
+
+**Source :** Arbeitnow
+
+**Localisation :** Zurich, Zürich, Switzerland
+
+**Type :** Contrat temporaire - statut a verifier
+
+**Contrat :** Experienced, contract
+
+**Remuneration :** Non indiquee
+
+**Anciennete :** 0 jour(s)
+
+**Indice de pertinence :** 14
+
+**Annonce :** https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-360577
+
+**Actions recommandees :**
+
+1. Verifier que l'annonce est disponible.
+2. Verifier les conditions depuis la Suisse.
+3. Verifier le type de contrat.
+4. Confirmer la remuneration.
+5. Preparer une proposition personnalisee.
+6. Demander validation avant tout envoi.
+
+---
+
+### 5. Senior Business Analyst
+
+**Entreprise :** Callista Group AG
+
+**Source :** Arbeitnow
+
+**Localisation :** Bern, Berne, Switzerland
+
+**Type :** Contrat temporaire - statut a verifier
+
+**Contrat :** Experienced, contract
+
+**Remuneration :** Non indiquee
+
+**Anciennete :** 0 jour(s)
+
+**Indice de pertinence :** 14
+
+**Annonce :** https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-business-analyst-bern-288302
+
+**Actions recommandees :**
+
+1. Verifier que l'annonce est disponible.
+2. Verifier les conditions depuis la Suisse.
+3. Verifier le type de contrat.
+4. Confirmer la remuneration.
+5. Preparer une proposition personnalisee.
+6. Demander validation avant tout envoi.
+
+---
+
+### 6. Senior Java/Angular Engineer
+
+**Entreprise :** SwissPeak Partners GmbH
+
+**Source :** Arbeitnow
+
+**Localisation :** Zurich, Zürich, Switzerland
+
+**Type :** Contrat temporaire - statut a verifier
+
+**Contrat :** Experienced, contract
+
+**Remuneration :** Non indiquee
+
+**Anciennete :** 0 jour(s)
+
+**Indice de pertinence :** 14
+
+**Annonce :** https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-java-angular-engineer-zurich-129509
+
+**Actions recommandees :**
+
+1. Verifier que l'annonce est disponible.
+2. Verifier les conditions depuis la Suisse.
+3. Verifier le type de contrat.
+4. Confirmer la remuneration.
+5. Preparer une proposition personnalisee.
+6. Demander validation avant tout envoi.
+
+---
+
+### 7. Senior Projektleiter – Hermes 2022
+
+**Entreprise :** Callista Group AG
+
+**Source :** Arbeitnow
+
+**Localisation :** Bern, Berne, Switzerland
+
+**Type :** Contrat temporaire - statut a verifier
+
+**Contrat :** Experienced, contract
+
+**Remuneration :** Non indiquee
+
+**Anciennete :** 0 jour(s)
+
+**Indice de pertinence :** 14
+
+**Annonce :** https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-projektleiter-hermes-2022-bern-388566
+
+**Actions recommandees :**
+
+1. Verifier que l'annonce est disponible.
+2. Verifier les conditions depuis la Suisse.
+3. Verifier le type de contrat.
+4. Confirmer la remuneration.
+5. Preparer une proposition personnalisee.
+6. Demander validation avant tout envoi.
+
+---
+
+### 8. Solution Architect
+
+**Entreprise :** SwissPeak Partners GmbH
+
+**Source :** Arbeitnow
+
+**Localisation :** Zurich, Zürich, Switzerland
+
+**Type :** Contrat temporaire - statut a verifier
+
+**Contrat :** Experienced, contract
+
+**Remuneration :** Non indiquee
+
+**Anciennete :** 0 jour(s)
+
+**Indice de pertinence :** 14
+
+**Annonce :** https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/solution-architect-zurich-99107
+
+**Actions recommandees :**
+
+1. Verifier que l'annonce est disponible.
+2. Verifier les conditions depuis la Suisse.
+3. Verifier le type de contrat.
+4. Confirmer la remuneration.
+5. Preparer une proposition personnalisee.
+6. Demander validation avant tout envoi.
+
+---
+
+### 9. Full-Stack Developer
 
 **Entreprise :** Fluence International, Inc.
 
@@ -169,48 +293,17 @@ Nombre : 10
 
 ---
 
-### 6. Abacus Consultant Finance, 80-100 %
+### 10. Aerospace Technical Designer
 
-**Entreprise :** Fidigit
-
-**Source :** Arbeitnow
-
-**Localisation :** Bern
-
-**Type :** Emploi salarie / permanent
-
-**Contrat :** Unbefristeter arbeitsvertrag, berufserfahren
-
-**Remuneration :** Non indiquee
-
-**Anciennete :** 0 jour(s)
-
-**Indice de pertinence :** 6
-
-**Annonce :** https://www.arbeitnow.ch/jobs/companies/fidigit/abacus-consultant-finance-80-100-bern-184201
-
-**Actions recommandees :**
-
-1. Verifier que l'annonce est disponible.
-2. Verifier les conditions depuis la Suisse.
-3. Verifier le type de contrat.
-4. Confirmer la remuneration.
-5. Preparer une proposition personnalisee.
-6. Demander validation avant tout envoi.
-
----
-
-### 7. CFO - international industrial group (m/f/d)
-
-**Entreprise :** CONCAPE
+**Entreprise :** OnTarget Communications
 
 **Source :** Arbeitnow
 
-**Localisation :** Lausanne
+**Localisation :** Basel, Basel-Stadt, Switzerland
 
 **Type :** Emploi salarie / permanent
 
-**Contrat :** Indefinite contract (unbefristeter arbeitsvertrag), executive
+**Contrat :** Experienced, fulltime permanent
 
 **Remuneration :** Non indiquee
 
@@ -218,7 +311,7 @@ Nombre : 10
 
 **Indice de pertinence :** 5
 
-**Annonce :** https://www.arbeitnow.ch/jobs/companies/concape/cfo-international-industrial-group-lausanne-255290
+**Annonce :** https://www.arbeitnow.ch/jobs/companies/ontarget-communications/aerospace-technical-designer-basel-275333
 
 **Actions recommandees :**
 
@@ -231,17 +324,17 @@ Nombre : 10
 
 ---
 
-### 8. Head of Finance (m/w/d)
+### 11. Business Analyst, Client Data and Onboarding
 
-**Entreprise :** Rotzinger Group
+**Entreprise :** SwissPeak Partners GmbH
 
 **Source :** Arbeitnow
 
-**Localisation :** Altendorf, Schwyz, Schweiz
+**Localisation :** Genève, Genève, Switzerland
 
 **Type :** Emploi salarie / permanent
 
-**Contrat :** Manager, fulltime permanent
+**Contrat :** Experienced, fulltime permanent
 
 **Remuneration :** Non indiquee
 
@@ -249,7 +342,7 @@ Nombre : 10
 
 **Indice de pertinence :** 5
 
-**Annonce :** https://www.arbeitnow.ch/jobs/companies/rotzinger-group/head-of-finance-altendorf-161071
+**Annonce :** https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/business-analyst-client-data-and-onboarding-geneve-243777
 
 **Actions recommandees :**
 
@@ -262,7 +355,69 @@ Nombre : 10
 
 ---
 
-### 9. IT Support Engineer
+### 12. Clinical Solutions Consultant
+
+**Entreprise :** Rivia
+
+**Source :** Arbeitnow
+
+**Localisation :** Zurich
+
+**Type :** Emploi salarie / permanent
+
+**Contrat :** Full Time
+
+**Remuneration :** Non indiquee
+
+**Anciennete :** 0 jour(s)
+
+**Indice de pertinence :** 5
+
+**Annonce :** https://www.arbeitnow.ch/jobs/companies/rivia/clinical-solutions-consultant-zurich-157323
+
+**Actions recommandees :**
+
+1. Verifier que l'annonce est disponible.
+2. Verifier les conditions depuis la Suisse.
+3. Verifier le type de contrat.
+4. Confirmer la remuneration.
+5. Preparer une proposition personnalisee.
+6. Demander validation avant tout envoi.
+
+---
+
+### 13. Consultant in Public Sector
+
+**Entreprise :** SwissPeak Partners GmbH
+
+**Source :** Arbeitnow
+
+**Localisation :** Zurich, Zürich, Switzerland
+
+**Type :** Emploi salarie / permanent
+
+**Contrat :** Experienced, fulltime permanent
+
+**Remuneration :** Non indiquee
+
+**Anciennete :** 0 jour(s)
+
+**Indice de pertinence :** 5
+
+**Annonce :** https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/consultant-in-public-sector-zurich-441878
+
+**Actions recommandees :**
+
+1. Verifier que l'annonce est disponible.
+2. Verifier les conditions depuis la Suisse.
+3. Verifier le type de contrat.
+4. Confirmer la remuneration.
+5. Preparer une proposition personnalisee.
+6. Demander validation avant tout envoi.
+
+---
+
+### 14. IT Support Engineer
 
 **Entreprise :** Nsc Global
 
@@ -281,37 +436,6 @@ Nombre : 10
 **Indice de pertinence :** 5
 
 **Annonce :** https://www.arbeitnow.ch/jobs/companies/nsc-global/it-support-engineer-basel-389628
-
-**Actions recommandees :**
-
-1. Verifier que l'annonce est disponible.
-2. Verifier les conditions depuis la Suisse.
-3. Verifier le type de contrat.
-4. Confirmer la remuneration.
-5. Preparer une proposition personnalisee.
-6. Demander validation avant tout envoi.
-
----
-
-### 10. Lab IT and Equipment Support Specialist
-
-**Entreprise :** Nsc Global
-
-**Source :** Arbeitnow
-
-**Localisation :** CH-Basel
-
-**Type :** Emploi salarie / permanent
-
-**Contrat :** Full Time
-
-**Remuneration :** Non indiquee
-
-**Anciennete :** 0 jour(s)
-
-**Indice de pertinence :** 5
-
-**Annonce :** https://www.arbeitnow.ch/jobs/companies/nsc-global/lab-it-and-equipment-support-specialist-basel-118284
 
 **Actions recommandees :**
 
