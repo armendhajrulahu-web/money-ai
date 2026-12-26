@@ -1,6 +1,6 @@
 # MONEY AI V5.1
 
-## Rapport du 25/12/2026
+## Rapport du 26/12/2026
 
 **Budget : 0 CHF**
 
@@ -28,7 +28,7 @@ Nombre : 8
 
 **Remuneration :** $50-$75 /hour
 
-**Anciennete :** 20 jour(s)
+**Anciennete :** 21 jour(s)
 
 **Indice de pertinence :** 22
 
@@ -59,7 +59,7 @@ Nombre : 8
 
 **Remuneration :** $20k -$35k
 
-**Anciennete :** 22 jour(s)
+**Anciennete :** 23 jour(s)
 
 **Indice de pertinence :** 22
 
@@ -90,7 +90,7 @@ Nombre : 8
 
 **Remuneration :** $3.5k–$5k/month
 
-**Anciennete :** 25 jour(s)
+**Anciennete :** 26 jour(s)
 
 **Indice de pertinence :** 12
 
@@ -121,7 +121,7 @@ Nombre : 8
 
 **Remuneration :** Non indiquee
 
-**Anciennete :** 0 jour(s)
+**Anciennete :** 1 jour(s)
 
 **Indice de pertinence :** 6
 
@@ -138,7 +138,38 @@ Nombre : 8
 
 ---
 
-### 5. Brand Designer - AI & Ops
+### 5. Head of Finance (m/w/d)
+
+**Entreprise :** Rotzinger Group
+
+**Source :** Arbeitnow
+
+**Localisation :** Altendorf, Schwyz, Schweiz
+
+**Type :** Emploi salarie / permanent
+
+**Contrat :** Manager, fulltime permanent
+
+**Remuneration :** Non indiquee
+
+**Anciennete :** 0 jour(s)
+
+**Indice de pertinence :** 5
+
+**Annonce :** https://www.arbeitnow.ch/jobs/companies/rotzinger-group/head-of-finance-altendorf-121388
+
+**Actions recommandees :**
+
+1. Verifier que l'annonce est disponible.
+2. Verifier les conditions depuis la Suisse.
+3. Verifier le type de contrat.
+4. Confirmer la remuneration.
+5. Preparer une proposition personnalisee.
+6. Demander validation avant tout envoi.
+
+---
+
+### 6. Brand Designer - AI & Ops
 
 **Entreprise :** Intonate
 
@@ -152,42 +183,11 @@ Nombre : 8
 
 **Remuneration :** Non indiquee
 
-**Anciennete :** 0 jour(s)
+**Anciennete :** 1 jour(s)
 
 **Indice de pertinence :** 5
 
 **Annonce :** https://www.arbeitnow.ch/jobs/companies/intonate/brand-designer-ai-ops-zurich-333947
-
-**Actions recommandees :**
-
-1. Verifier que l'annonce est disponible.
-2. Verifier les conditions depuis la Suisse.
-3. Verifier le type de contrat.
-4. Confirmer la remuneration.
-5. Preparer une proposition personnalisee.
-6. Demander validation avant tout envoi.
-
----
-
-### 6. Junior Analyst – Trading & Best Execution
-
-**Entreprise :** Philos & Partners Ltd.
-
-**Source :** Arbeitnow
-
-**Localisation :** Zürich
-
-**Type :** Emploi salarie / permanent
-
-**Contrat :** Indefinite contract (unbefristeter arbeitsvertrag), entry
-
-**Remuneration :** Non indiquee
-
-**Anciennete :** 0 jour(s)
-
-**Indice de pertinence :** 5
-
-**Annonce :** https://www.arbeitnow.ch/jobs/companies/philos-partners-ltd/junior-analyst-trading-best-execution-zurich-481404
 
 **Actions recommandees :**
 
@@ -214,7 +214,7 @@ Nombre : 8
 
 **Remuneration :** Non indiquee
 
-**Anciennete :** 0 jour(s)
+**Anciennete :** 1 jour(s)
 
 **Indice de pertinence :** 5
 
@@ -231,25 +231,25 @@ Nombre : 8
 
 ---
 
-### 8. Senior Security Software Engineer / DevSecOps
+### 8. Senior Software Engineer - Platform
 
-**Entreprise :** PROSTAFF Schweiz GmbH
+**Entreprise :** Intonate
 
 **Source :** Arbeitnow
 
-**Localisation :** Zürich
+**Localisation :** Zurich HQ
 
 **Type :** Emploi salarie / permanent
 
-**Contrat :** Unbefristeter arbeitsvertrag, berufserfahren
+**Contrat :** Full Time
 
 **Remuneration :** Non indiquee
 
-**Anciennete :** 0 jour(s)
+**Anciennete :** 1 jour(s)
 
 **Indice de pertinence :** 5
 
-**Annonce :** https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-security-software-engineer-devsecops-zurich-29611
+**Annonce :** https://www.arbeitnow.ch/jobs/companies/intonate/senior-software-engineer-platform-zurich-14619
 
 **Actions recommandees :**
 
